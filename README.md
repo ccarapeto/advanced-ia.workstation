@@ -1,4 +1,4 @@
-Creación de un Laboratorio Avanzado de Inteligencia Artificial desde Cero para Proyectos de Redes Neuronales y Algoritmos Avanzados Autor: DesarrolladorFecha: Julio de 2026
+Creación de un Laboratorio Avanzado de Inteligencia Artificial desde Cero para Proyectos de Redes Neuronales y Algoritmos Avanzados Autor: Carlos Carapeto Desarrollador: Carlos Carapeto Fecha: Julio de 2026
 
 Carácter: Documentación Técnica de Infraestructura / Repositorio de Ingeniería Resumen Ejecutivo
 
