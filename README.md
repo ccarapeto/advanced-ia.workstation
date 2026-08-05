@@ -15,6 +15,14 @@ Proyecto orientado al diseño, despliegue y documentación de una workstation Li
 - Documentar decisiones, incidencias y procedimientos de troubleshooting.
 - Utilizar Git y GitHub como herramientas de trazabilidad y portfolio técnico.
 
+## 📘 Documentación técnica Enterprise
+
+El proyecto dispone de una **Edición Enterprise ampliada**, que documenta en profundidad la arquitectura, metodología de despliegue, integración NVIDIA/CUDA/PyTorch, troubleshooting, seguridad, roadmap y criterios de validación técnica.
+
+[📄 Consultar Advanced IA Workstation — Enterprise Edition](docs/enterprise/Advanced_IA_Workstation_Enterprise_Edicion_Profesional.pdf)
+
+> El README funciona como presentación ejecutiva del proyecto. La Edición Enterprise amplía la documentación técnica, las decisiones de ingeniería y el proceso de implementación.
+
 ## Arquitectura
 
 ```text
@@ -119,12 +127,6 @@ Próximas líneas de evolución, que **no se presentan como implementadas hasta 
 - Whisper y procesamiento de voz.
 - Monitorización de CPU, RAM, almacenamiento y GPU.
 - Pruebas automatizadas / CI.
-
-## Documentación técnica
-
-El proyecto dispone de una **Edición Enterprise ampliada** con arquitectura, metodología de despliegue, compatibilidad NVIDIA/CUDA/PyTorch, troubleshooting, seguridad, roadmap y criterios de validación.
-
-La documentación extensa actúa como evidencia técnica; este README funciona como presentación rápida del proyecto.
 
 ## Estado
 
