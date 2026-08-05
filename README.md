@@ -15,24 +15,23 @@ Proyecto orientado al diseño, despliegue y documentación de una workstation Li
 - Documentar decisiones, incidencias y procedimientos de troubleshooting.
 - Utilizar Git y GitHub como herramientas de trazabilidad y portfolio técnico.
 
-## 📘 Documentación técnica Enterprise
+## 📚 Documentación del proyecto
 
-El proyecto dispone de una **Edición Enterprise ampliada**, que documenta en profundidad la arquitectura, metodología de despliegue, integración NVIDIA/CUDA/PyTorch, troubleshooting, seguridad, roadmap y criterios de validación técnica.
+### 📘 Enterprise Edition
 
-[📄 Consultar Advanced IA Workstation — Enterprise Edition](docs/enterprise/Advanced_IA_Workstation_Enterprise_Edicion_Profesional.pdf)
+Documentación técnica completa del proyecto, incluyendo arquitectura, decisiones de ingeniería, troubleshooting, infraestructura, metodología y evidencias técnicas.
 
-> El README funciona como presentación ejecutiva del proyecto. La Edición Enterprise amplía la documentación técnica, las decisiones de ingeniería y el proceso de implementación.
+[📄 Consultar Enterprise Edition](docs/enterprise/Advanced_IA_Workstation_Enterprise_Edicion_Profesional.pdf)
 
-> ## 🗺️ Roadmap Técnico 2026
+---
 
-La evolución del proyecto se estructura mediante un **Roadmap técnico de 12 semanas**, dividido en cuatro fases progresivas de desarrollo, validación e integración.
+### 🗺️ Roadmap Técnico 2026
 
-El documento define los objetivos de cada fase, criterios de aceptación, estrategia de validación, trazabilidad mediante Git y una matriz de gestión de riesgos técnicos.
+Plan de evolución del proyecto, fases de implementación, hitos, criterios de aceptación, gestión de riesgos y planificación técnica.
 
-[📄 Consultar Advanced IA Workstation — Roadmap Técnico 2026](docs/roadmap/Advanced_IA_Workstation_Roadmap_2026.pdf)
+[📄 Consultar Roadmap Técnico 2026](docs/roadmap/Advanced_IA_Workstation_Roadmap_2026_Enterprise.pdf)
 
-> El Roadmap diferencia explícitamente entre funcionalidades implementadas, fases experimentales y capacidades planificadas. Cada fase se considera completada únicamente cuando dispone de evidencia técnica verificable.
-
+> La Enterprise Edition documenta el estado actual del proyecto. El Roadmap define su evolución prevista y se actualiza conforme cada fase queda implementada y validada.
 ## Arquitectura
 
 ```text
