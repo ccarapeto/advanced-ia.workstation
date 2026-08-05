@@ -23,6 +23,16 @@ El proyecto dispone de una **Edición Enterprise ampliada**, que documenta en pr
 
 > El README funciona como presentación ejecutiva del proyecto. La Edición Enterprise amplía la documentación técnica, las decisiones de ingeniería y el proceso de implementación.
 
+> ## 🗺️ Roadmap Técnico 2026
+
+La evolución del proyecto se estructura mediante un **Roadmap técnico de 12 semanas**, dividido en cuatro fases progresivas de desarrollo, validación e integración.
+
+El documento define los objetivos de cada fase, criterios de aceptación, estrategia de validación, trazabilidad mediante Git y una matriz de gestión de riesgos técnicos.
+
+[📄 Consultar Advanced IA Workstation — Roadmap Técnico 2026](docs/roadmap/Advanced_IA_Workstation_Roadmap_2026.pdf)
+
+> El Roadmap diferencia explícitamente entre funcionalidades implementadas, fases experimentales y capacidades planificadas. Cada fase se considera completada únicamente cuando dispone de evidencia técnica verificable.
+
 ## Arquitectura
 
 ```text
